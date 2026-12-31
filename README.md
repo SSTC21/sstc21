@@ -1,16 +1,21 @@
-## Hi there 👋
+# Steven St Clair
 
-<!--
-**SSTC21/sstc21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity | Governance, Risk & Compliance (GRC) | Third-Party Risk Management**
 
-Here are some ideas to get you started:
+My background combines cybersecurity, finance, and business management. I focus on helping organizations understand security risks and make informed business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research & Projects
+
+- **Automotive Cybersecurity** — Researching connected vehicle security, EV charging infrastructure, and Python-based educational simulations at International Hellenic University.
+- **Third-Party Risk Management** — Exploring practical approaches to vendor risk assessment for small and medium-sized businesses.
+
+## Areas of Interest
+
+- Cybersecurity governance and compliance
+- Third-party and supply chain risk
+- Security controls and risk assessment
+- Automotive and embedded systems security
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sstc21/) | [Email](mailto:steven@aurelianblackwing.com)
